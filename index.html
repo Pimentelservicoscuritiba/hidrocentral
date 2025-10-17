@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #cc0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .company-name {
+            font-size: 48px;
+            font-weight: bold;
+            color: #000;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+        .neon-button {
+            padding: 20px 50px;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #fff;
+            background-color: transparent;
+            border: 3px solid #fff;
+            border-radius: 50px;
+            cursor: pointer;
+            position: relative;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            animation: neon-blink 1.5s infinite alternate;
+        }
+
+        .neon-button:hover {
+            transform: scale(1.05);
+        }
+
+        @keyframes neon-blink {
+            0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+                text-shadow: 
+                    0 0 10px #fff,
+                    0 0 20px #fff,
+                    0 0 30px #fff,
+                    0 0 40px #00ff00,
+                    0 0 70px #00ff00,
+                    0 0 80px #00ff00,
+                    0 0 100px #00ff00,
+                    0 0 150px #00ff00;
+                box-shadow: 
+                    0 0 10px #fff,
+                    0 0 20px #fff,
+                    0 0 30px #00ff00,
+                    0 0 40px #00ff00,
+                    0 0 50px #00ff00,
+                    inset 0 0 10px rgba(0, 255, 0, 0.3);
+                border-color: #00ff00;
+            }
+            20%, 24%, 55% {
+                text-shadow: none;
+                box-shadow: none;
+                border-color: #fff;
+            }
+        }
+
+        .phone-button {
+            animation-delay: 0.3s;
+        }
+
+        .whatsapp-button {
+            animation-delay: 0.7s;
+        }
+
+        @media (max-width: 600px) {
+            .neon-button {
+                padding: 15px 35px;
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="company-name">HidroCentral</h1>
+        <a href="tel:+5541991413459" class="neon-button phone-button">
+            📞 Ligar
+        </a>
+        <a href="https://wa.me/5541991413459" target="_blank" class="neon-button whatsapp-button">
+            💬 WhatsApp
+        </a>
+    </div>
+</body>
+</html>
+
